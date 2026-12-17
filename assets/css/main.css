@@ -4310,3 +4310,8 @@
 			}
 
 		}
+#one,#two,#three{display:none}
+
+h1 {
+    color: #bde8ff;
+}
